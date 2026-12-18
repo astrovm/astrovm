@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">astro&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 304, Total Commits  : 9559, Total PRs: 3399, Total Issues: 711, Contributed to (last year): 10</desc>
+        <desc id="descId">Total Stars Earned: 303, Total Commits  : 9569, Total PRs: 3417, Total Issues: 711, Contributed to (last year): 10</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 34.563128760707414;
+        stroke-dashoffset: 34.59626568542145;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >304</text>
+      >303</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
